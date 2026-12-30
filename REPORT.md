@@ -81,7 +81,7 @@ That is why it went to a pre-registered check on questions no run had seen. The 
 - **Model and engine:** Sarvam-105B-1711, NVFP4, vLLM 0.33, one RTX PRO 6000 on Nebius.
 - **What looping means here:** without any training, some layers run more than once per token:
   - **layer mode:** each layer loops on itself (the looping paper's recipe);
-  - **block mode:** layers A..B run, then their output goes back into A (your design; routing is
+  - **block mode:** layers A..B run, then their output goes back into A (the main question here; routing is
     recomputed on every pass, so each pass can pick different experts);
   - **gated (Inkling-style):** every later pass restarts from the block's input plus a share g of the
     previous pass's change.
@@ -117,7 +117,7 @@ The first baseline run happened to land low on BBH: the plain repeat "beat" it b
 | block ×2, L12–15 | −0.07 | [−0.51, +0.35] | 0.75 |
 | block ×2, L16–19 | −0.30 | [−0.72, +0.14] | 0.18 |
 | damped block, concept band L24–27 | −0.34 | [−0.71, +0.03] | 0.07 |
-| **block ×2, L14–17 (your loop)** | **−0.66** | [−1.08, −0.24] | 0.003 |
+| **block ×2, L14–17 (the main question)** | **−0.66** | [−1.08, −0.24] | 0.003 |
 | block ×2, 8 layers L12–19 | −1.04 | [−1.49, −0.60] | 3·10⁻⁶ |
 | block ×2, concept band L24–27 | −1.51 | [−1.91, −1.14] | 9·10⁻¹⁵ |
 | layer mode, naive K=2 | −1.98 | [−2.44, −1.54] | 3·10⁻¹⁸ |
@@ -362,7 +362,7 @@ runs, compared with the plain mean.
 
 ## Sarvam-30B replication (amendment 9)
 
-**Setup (the user's choices):**
+**Setup:**
 - **Model:** `sarvamai/sarvam-30b` in BF16, the weights Sarvam Lens read. 19 layers, 128 experts
   top-6 plus a shared expert, grouped-query attention, on vLLM's Bailing-MoE blocks.
 - **Weights:** Sarvam publishes it in FP32 (128.7 GB), which did not fit the disk. It was fetched and
@@ -511,7 +511,7 @@ the clearest costs.
 - **A first attempt crashed before evaluating anything.** The planner asserted when a launch has only
   2 arms. That cost about $0.09. It is fixed, with a regression test.
 - **The rerun needed a reboot.** The model loaded cold, so the budget guard stopped before the looped
-  arm to stay within the approved total.
+  arm to stay within the budget set for the pilot.
 
 **What it says:**
 - **With thinking on, ARC-Challenge is at or near ceiling** for this model: 50/50, all within budget,
@@ -567,7 +567,7 @@ graphs captured with their own config active.
 - **Configs:** the untrained block loop (block ×2 and ×3 at L14–17, and ×2 in the concept band
   L24–27), compared with the plain model and a plain repeat, which measures engine noise.
 
-**Your "different experts on each loop" requirement works.** On the repeat pass, a large share of
+**The design goal of "different experts on each loop" is met.** On the repeat pass, a large share of
 each token's 8 experts change, far beyond engine noise:
 
 | layer | text | BBH | engine noise |
@@ -622,10 +622,10 @@ the gated loop or the loop at L12–15.
 | Sarvam-30B study (own meter: download, FP32→BF16 conversion, checks) | $2.89, plus a 5-minute poweroff grace |
 | Sarvam-30B chat-format rerun (own meter, cold reboot) | $1.19, plus a 5-minute poweroff grace |
 
-- **Total:** about **$23.6**: about $19.1 for the 105B work, $3.05 for the Sarvam-30B study and $1.35 for its chat-format rerun (approved at about $3 and $1.3). It is ±$0.2 until the Nebius bill confirms it.
-- **The VM is stopped** (Nebius shows `STOPPED`, public IP released).
-- **Still billing:** the 200 GiB boot disk, about **$0.47/day**, while it exists. It holds the model,
-  the full setup and every raw result, so a restart needs no re-download. Nothing has been deleted.
+- **Total:** about **$23.6**: about $19.1 for the 105B work, $3.05 for the Sarvam-30B study and $1.35 for its chat-format rerun (budgeted at about $3 and $1.3). It is ±$0.2 until the Nebius bill confirms it.
+- **The VM was stopped after the last run.**
+- **Not in the total:** the 200 GiB boot disk, about **$0.47/day** for as long as it is kept. It holds the model,
+  the full setup and every raw result, so a restart needs no re-download.
 
 ## What this means
 
@@ -685,11 +685,11 @@ What carries over to Sarvam:
 1. **Train the loop instead of testing it frozen**, which is what every released looped model does.
    Copy Dory2.0 and GLM-5.4 at small scale: zero-initialised per-pass gates and loop conditioning,
    then a short mixed-loop-count training run, on a small open MoE against a matched loop-off
-   control. This is the training pilot proposed earlier.
+   control.
 2. **If thinking-mode results are wanted,** use the decode-only CUDA-graph mode, now validated on the
    GPU and 4.4× faster. The GPQA-Diamond pilot already suggests that the untrained loop lengthens
    thinking without improving it.
 3. **Map the science-QA effect further** (SciQ, done: confirmed). OpenBookQA or MMLU's science
    subjects in the same format, with replicates, would show where it stops.
-4. **Delete the VM and disk** when the work is done, to stop the ~$0.47/day. The disk holds every
-   raw result: copy anything wanted first. The analysed tables are already local.
+4. **Delete the VM and disk** once no further runs are planned, to end the ~$0.47/day of disk cost.
+   The disk holds the model, the setup and every raw result.
