@@ -1,0 +1,22 @@
+# Chat-format check (PREREGISTRATION.md, amendment 8): ARC-Easy validation split, answered with a letter
+# through the chat template (thinking off). See chat_mc_utils.py.
+task: arc_easy_val_chat
+dataset_path: allenai/ai2_arc
+dataset_name: ARC-Easy
+output_type: generate_until
+test_split: validation
+doc_to_text: !function chat_mc_utils.arc_doc_to_text
+doc_to_target: !function chat_mc_utils.arc_doc_to_target
+process_results: !function chat_mc_utils.arc_process_results
+generation_kwargs:
+  until: []
+  do_sample: false
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+  - metric: answered
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

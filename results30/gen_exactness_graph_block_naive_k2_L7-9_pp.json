@@ -1,0 +1,21 @@
+{
+  "n_tokens": 48,
+  "configs": {
+    "block_naive_k2_L7-9_pp": {
+      "same_prefix": [
+        1,
+        18,
+        39,
+        48,
+        48,
+        48,
+        36,
+        39
+      ],
+      "mean_same_prefix": 34.625,
+      "identical": 3
+    }
+  },
+  "reference": 37.5,
+  "passed": true
+}

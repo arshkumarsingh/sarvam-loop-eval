@@ -1,0 +1,21 @@
+{
+  "n_tokens": 48,
+  "configs": {
+    "block_anchor_k2_g0.5_L8-10_pp": {
+      "same_prefix": [
+        48,
+        7,
+        48,
+        48,
+        19,
+        11,
+        17,
+        21
+      ],
+      "mean_same_prefix": 27.375,
+      "identical": 3
+    }
+  },
+  "reference": 37.5,
+  "passed": true
+}

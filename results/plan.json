@@ -1,0 +1,25 @@
+{
+  "preset": "checks",
+  "est_mtok_per_config": 13.51,
+  "est_hours_baseline": 0.23303423051193714,
+  "est_hours_looped": 0.27081804559540756,
+  "est_hours_total": 1.7823748739174419,
+  "est_cost_total": 3.2082747730513956,
+  "configs": [
+    "baseline",
+    "baseline_r1",
+    "block_anchor_k2_g0.5_L14-17_pp",
+    "block_naive_k2_L12-15_pp",
+    "baseline_r2",
+    "block_anchor_k2_g0.5_L14-17_pp_r1",
+    "block_naive_k2_L12-15_pp_r1"
+  ],
+  "llm_extra": {
+    "compilation_config": {
+      "mode": 0
+    },
+    "enable_chunked_prefill": false
+  },
+  "spent_at_plan": 10.863980000000002,
+  "fast_path": true
+}

@@ -1,0 +1,26 @@
+# ARC-Challenge with the model thinking before it answers (chat template, thinking on).
+# Pilot (PREREGISTRATION.md, amendment 5) on the test split: it measures thinking length,
+# accuracy and truncation, to price a full thinking-mode ARC test on unseen splits.
+task: arc_challenge_thinking
+dataset_path: allenai/ai2_arc
+dataset_name: ARC-Challenge
+output_type: generate_until
+test_split: test
+doc_to_text: !function arc_thinking_utils.doc_to_text
+doc_to_target: !function arc_thinking_utils.doc_to_target
+process_results: !function arc_thinking_utils.process_results
+generation_kwargs:
+  until: []
+  do_sample: false
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+  - metric: finished
+    aggregation: mean
+    higher_is_better: true
+  - metric: answered
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

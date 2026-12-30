@@ -1,0 +1,86 @@
+{
+  "tokens": 364,
+  "configs": {
+    "baseline": {
+      "tag": "baseline",
+      "nll_per_token": 2.189221576326521,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 0,
+        "layer_evals": 0,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "k1_identity": {
+      "tag": "rk_k1_b0.5_L14-17_first_pin",
+      "nll_per_token": 2.1735199442039823,
+      "delta_nll": -0.015701632122538722,
+      "mean_abs_dlogprob": 0.3535504354901122,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 4,
+        "stash_calls": 0,
+        "pin_records": 4,
+        "pin_replays": 0
+      }
+    },
+    "default": {
+      "tag": "rk_k2_b0.5_L14-17_first_pin",
+      "nll_per_token": 2.160249811865658,
+      "delta_nll": -0.028971764460862914,
+      "mean_abs_dlogprob": 0.3789156944365751,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 8,
+        "stash_calls": 4,
+        "pin_records": 4,
+        "pin_replays": 4
+      }
+    },
+    "naive_k2": {
+      "tag": "naive_k2_L14-17_first_pin",
+      "nll_per_token": 2.210173670472159,
+      "delta_nll": 0.020952094145637812,
+      "mean_abs_dlogprob": 0.44860677464071735,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 8,
+        "stash_calls": 4,
+        "pin_records": 4,
+        "pin_replays": 4
+      }
+    },
+    "naive_k4": {
+      "tag": "naive_k4_L14-17_first_pin",
+      "nll_per_token": 2.285161139676946,
+      "delta_nll": 0.09593956335042497,
+      "mean_abs_dlogprob": 0.6353627033073845,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 16,
+        "stash_calls": 4,
+        "pin_records": 4,
+        "pin_replays": 12
+      }
+    }
+  },
+  "generations": {
+    "baseline": [
+      "The capital of India is New Delhi.\"\n  - \"The capital of the United<think>\nThe user wants a list of 10 questions and answers about the given text.\nThe text is: \"The capital of",
+      "भारत की सबसे लंबी नदी कौन सी है?\n<think>The user asks a straightforward factual question in Hindi: \"What is the name of the longest river in India?\" (भारत की सबसे लंबी नदी कौन सी है?).\n\nI",
+      "def is_prime(n):\n<think>The user gave a function header `def is_prime(n):`. They likely want to implement a function to check if a number is prime. The prompt is just the function header."
+    ],
+    "default": [
+      "The capital of India is New Delhi.\"\n  - \"The capital of Japan is Tokyo.\"\n  <think>The user wants me to answer a question based on a provided context.\n\nContext:\n- \"The capital of",
+      "भारत की सबसे लंबी नदी कौन सी है?\n<think>The user asks a straightforward factual question in Hindi: \"भारत की सबसे लंबी नदी कौन सी है?\" (What is the longest river in India?).\n\nI need to answer",
+      "def is_prime(n):\n<think>The user gave a function signature: is_prime(n): and likely wants a function to check if a number is prime. The user didn\\'t ask a question explicitly. The user"
+    ]
+  },
+  "failures": [
+    "K=1 does not reproduce the baseline: the residual plumbing is wrong"
+  ],
+  "passed": false
+}

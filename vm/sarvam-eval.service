@@ -1,0 +1,20 @@
+[Unit]
+Description=Sarvam looping eval (starts on every boot, resumes after preemption)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=user
+WorkingDirectory=/home/user/sarvam-loop-eval
+EnvironmentFile=/home/user/sarvam-loop-eval/run.env
+ExecStart=/bin/bash /home/user/sarvam-loop-eval/vm/bootstrap.sh
+StandardOutput=append:/home/user/sarvam-loop-eval/run.log
+StandardError=append:/home/user/sarvam-loop-eval/run.log
+KillSignal=SIGTERM
+# Preemption gives 60 s between SIGTERM and SIGKILL.
+TimeoutStopSec=50
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

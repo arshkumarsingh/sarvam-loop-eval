@@ -1,0 +1,21 @@
+# Local VM state written by nebius/create_vm.sh: instance id, public IP, creation time.
+nebius/.vm_id
+nebius/.vm_ip
+nebius/.vm_created_at
+
+# Kept off the public copy: the unredacted GPQA transcripts (see README, "Files").
+/.private/
+
+# Thread figures, fonts and paint sessions are not part of this repo.
+/thread/
+
+# Written at the project root on the VM by nebius/push_and_run.sh and the systemd unit.
+/run.env
+/run.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/

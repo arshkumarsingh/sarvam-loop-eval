@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sarvam-loop"
+version = "0.1.0"
+description = "Training-free layer looping (arXiv 2605.23872) for Sarvam-105B in vLLM"
+requires-python = ">=3.10"
+dependencies = ["torch"]
+
+[project.entry-points."vllm.general_plugins"]
+sarvam_loop = "sarvam_loop:register"
+
+[tool.setuptools]
+packages = ["sarvam_loop"]

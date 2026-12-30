@@ -1,0 +1,26 @@
+{
+  "preset": "quick",
+  "est_mtok_per_config": 5.08,
+  "est_hours_baseline": 0.08699458238916967,
+  "est_hours_looped": 0.10199919931567095,
+  "est_hours_total": 0.8519885772567016,
+  "est_cost_total": 1.533579439062063,
+  "configs": [
+    "baseline",
+    "rk_k2_b0.5_L14-17_first_pin",
+    "rk_k1_b0.5_L14-17_first_pin",
+    "naive_k2_L14-17_first_pin",
+    "rk_k2_b0.5_L12-15_first_pin",
+    "rk_k2_b0.5_L16-19_first_pin",
+    "rk_k2_b0.5_L14-17_first_nopin",
+    "rk_k3_b0.5_L14-17_first_pin"
+  ],
+  "llm_extra": {
+    "compilation_config": {
+      "mode": 0
+    },
+    "enable_chunked_prefill": false
+  },
+  "spent_at_plan": 2.2605299999999997,
+  "fast_path": false
+}

@@ -1,0 +1,21 @@
+{
+  "n_tokens": 48,
+  "configs": {
+    "baseline_r1": {
+      "same_prefix": [
+        0,
+        2,
+        48,
+        48,
+        37,
+        14,
+        0,
+        8
+      ],
+      "mean_same_prefix": 19.625,
+      "identical": 2
+    }
+  },
+  "reference": 23.5,
+  "passed": true
+}

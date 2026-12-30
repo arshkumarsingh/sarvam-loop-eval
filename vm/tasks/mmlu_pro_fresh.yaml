@@ -1,0 +1,19 @@
+# MMLU-Pro (the Sarvam-105B-1711 model card's knowledge benchmark) as zero-shot letter-choice
+# scoring, for the reasoning check (PREREGISTRATION.md, amendment 3). Only questions NOT taken
+# from the original MMLU (sources stemez, theoremQA, scibench: 5,222), because the exploration
+# set scored all of MMLU. The model card's numbers come from thinking-mode generation, so they
+# are not comparable with these.
+task: mmlu_pro_fresh
+dataset_path: TIGER-Lab/MMLU-Pro
+output_type: multiple_choice
+test_split: test
+process_docs: !function mmlu_pro_fresh_utils.process_docs
+doc_to_text: !function mmlu_pro_fresh_utils.doc_to_text
+doc_to_choice: !function mmlu_pro_fresh_utils.doc_to_choice
+doc_to_target: answer_index
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

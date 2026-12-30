@@ -1,0 +1,26 @@
+{
+  "configs": {
+    "baseline": {
+      "fast_requests": 40,
+      "mean_abs_diff": 0.8790256956825033,
+      "mean_signed_diff": 0.4767220869427547,
+      "noise_mean_abs_diff": 0.809566876036115,
+      "noise_se": 0.24959067808027885,
+      "answers_checked": 11,
+      "answers_changed": 0,
+      "noise_answers_changed": 0
+    },
+    "default": {
+      "fast_requests": 40,
+      "mean_abs_diff": 0.8654491667170078,
+      "mean_signed_diff": 0.18688535341061652,
+      "noise_mean_abs_diff": 0.5210343283135443,
+      "noise_se": 0.14881449627139137,
+      "answers_checked": 12,
+      "answers_changed": 0,
+      "noise_answers_changed": 0
+    }
+  },
+  "enabled": false,
+  "reason": "default: fast and reference paths disagree beyond run-to-run noise ({'fast_requests': 40, 'mean_abs_diff': 0.8654491667170078, 'mean_signed_diff': 0.18688535341061652, 'noise_mean_abs_diff': 0.5210343283135443, 'noise_se': 0.14881449627139137, 'answers_checked': 12, 'answers_changed': 0, 'noise_answers_changed': 0})"
+}

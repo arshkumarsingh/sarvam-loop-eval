@@ -1,0 +1,76 @@
+{
+  "n_tokens": 48,
+  "configs": {
+    "baseline": {
+      "same_prefix": [
+        48,
+        48,
+        48,
+        1,
+        48,
+        48,
+        38,
+        21
+      ],
+      "mean_same_prefix": 37.5,
+      "identical": 5
+    },
+    "block_anchor_k2_g0.5_L8-10_pp": {
+      "same_prefix": [
+        48,
+        18,
+        39,
+        1,
+        29,
+        35,
+        36,
+        37
+      ],
+      "mean_same_prefix": 30.375,
+      "identical": 1
+    },
+    "block_naive_k2_L7-9_pp": {
+      "same_prefix": [
+        1,
+        18,
+        39,
+        48,
+        48,
+        48,
+        36,
+        39
+      ],
+      "mean_same_prefix": 34.625,
+      "identical": 3
+    },
+    "block_anchor_k2_g0.5_L8-10": {
+      "same_prefix": [
+        1,
+        18,
+        39,
+        48,
+        48,
+        31,
+        36,
+        48
+      ],
+      "mean_same_prefix": 33.625,
+      "identical": 3
+    },
+    "block_naive_k2_L7-9": {
+      "same_prefix": [
+        1,
+        26,
+        48,
+        48,
+        48,
+        48,
+        44,
+        38
+      ],
+      "mean_same_prefix": 37.625,
+      "identical": 4
+    }
+  },
+  "passed": true
+}

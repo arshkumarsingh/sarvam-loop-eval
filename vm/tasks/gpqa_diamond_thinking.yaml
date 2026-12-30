@@ -1,0 +1,26 @@
+# GPQA-Diamond with thinking on (amendment 6): where Sarvam trails most among the benchmarks this
+# setup can score (model card: 78.2 NVFP4 vs 88.7 for the best competitor). Pilot: first 30 questions.
+task: gpqa_diamond_thinking
+dataset_path: Idavidrein/gpqa
+dataset_name: gpqa_diamond
+output_type: generate_until
+test_split: train
+process_docs: !function arc_thinking_utils.gpqa_process_docs
+doc_to_text: !function arc_thinking_utils.gpqa_doc_to_text
+doc_to_target: !function arc_thinking_utils.gpqa_doc_to_target
+process_results: !function arc_thinking_utils.gpqa_process_results
+generation_kwargs:
+  until: []
+  do_sample: false
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+  - metric: finished
+    aggregation: mean
+    higher_is_better: true
+  - metric: answered
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0

@@ -1,0 +1,470 @@
+[bootstrap 2026-12-28 18:15:18] boot 83f9e319-b290-4a7d-98c9-ee79d55c9451, metered spend so far $0.03 of $14.40
+name, memory.total [MiB], driver_version
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.196.07
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/user/.local/bin
+  uv
+  uvx
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+Creating virtual environment at: .venv
+Activate with: source .venv/bin/activate
+Resolved 199 packages in 1.54s
+Downloading torchcodec (9.5MiB)
+Downloading hf-xet (4.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading grpcio (7.0MiB)
+Downloading pillow (6.8MiB)
+Downloading sympy (6.0MiB)
+Downloading nvidia-cudnn-cu13 (527.5MiB)
+Downloading pycountry (7.7MiB)
+Downloading opencv-python-headless (60.8MiB)
+Downloading transformers (12.2MiB)
+Downloading triton (235.4MiB)
+Downloading torch (532.8MiB)
+Downloading mistral-common (6.3MiB)
+Downloading nvidia-nvjitlink (45.1MiB)
+Downloading nvidia-cuda-nvrtc (44.8MiB)
+Downloading nvidia-cuda-nvcc (45.6MiB)
+Downloading nvidia-cusparse (143.9MiB)
+Downloading nvidia-nvshmem-cu13 (57.6MiB)
+Downloading cuda-bindings (8.0MiB)
+Downloading nvidia-cudnn-frontend (28.8MiB)
+Downloading z3-solver (27.9MiB)
+Downloading nccl4py (3.5MiB)
+Downloading instanttensor (7.0MiB)
+Downloading cuda-core (6.9MiB)
+Downloading llvmlite (53.7MiB)
+Downloading nvidia-cutlass-dsl-libs-cu13 (87.7MiB)
+Downloading numpy (15.9MiB)
+Downloading nvidia-cuda-cccl (3.9MiB)
+Downloading pynvvideocodec (41.2MiB)
+Downloading flashinfer-python (59.2MiB)
+Downloading nvidia-cutlass-dsl-libs-cu12 (87.5MiB)
+Downloading nvidia-cusparselt-cu13 (162.3MiB)
+Downloading numba (3.6MiB)
+Downloading nvidia-cuda-cupti (11.4MiB)
+Downloading nccl-extensions (25.7MiB)
+Downloading nvidia-curand (57.1MiB)
+Downloading vllm (320.8MiB)
+Downloading uvloop (4.3MiB)
+Downloading nvidia-cusolver (216.9MiB)
+Downloading tilelang (48.2MiB)
+Downloading nvidia-cublas (386.1MiB)
+Downloading nvidia-nccl-cu13 (206.0MiB)
+Downloading nvidia-nvvm (72.8MiB)
+Downloading nvidia-cufft (208.1MiB)
+Downloading tokenspeed-triton (90.7MiB)
+Downloading torchvision (7.2MiB)
+Downloading oss-harmony (3.4MiB)
+Downloading tokenizers (3.2MiB)
+Downloading anthropic (3.2MiB)
+Downloading llguidance (2.9MiB)
+ Downloaded torchcodec
+Downloading nvidia-cutlass-dsl-libs-base (2.9MiB)
+ Downloaded torchvision
+Downloading openai (2.7MiB)
+ Downloaded nccl4py
+Downloading fastsafetensors (2.6MiB)
+ Downloaded llguidance
+Downloading outlines-core (2.2MiB)
+ Downloaded tokenizers
+Downloading apache-tvm-ffi (2.6MiB)
+ Downloaded hf-xet
+ Downloaded oss-harmony
+Downloading nvidia-cuda-runtime (2.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded numba
+Downloading networkx (2.0MiB)
+ Downloaded uvloop
+Downloading aiohttp (1.8MiB)
+ Downloaded cryptography
+Downloading nvidia-cufile (1.3MiB)
+ Downloaded nvidia-cutlass-dsl-libs-base
+Downloading xgrammar (1.3MiB)
+ Downloaded outlines-core
+Downloading pygments (1.2MiB)
+ Downloaded nvidia-cuda-cccl
+Downloading nvidia-cutlass-dsl-libs-core (1.6MiB)
+ Downloaded nvidia-cufile
+ Downloaded mistral-common
+Downloading sentencepiece (1.6MiB)
+ Downloaded xgrammar
+ Downloaded sympy
+Downloading tiktoken (1.1MiB)
+ Downloaded nvidia-cuda-runtime
+ Downloaded pydantic-core
+Downloading setuptools (1.0MiB)
+ Downloaded fastsafetensors
+ Downloaded openai
+ Downloaded aiohttp
+ Downloaded apache-tvm-ffi
+ Downloaded networkx
+ Downloaded pillow
+ Downloaded grpcio
+ Downloaded cuda-core
+ Downloaded instanttensor
+ Downloaded pygments
+ Downloaded tiktoken
+ Downloaded setuptools
+ Downloaded anthropic
+ Downloaded nvidia-cutlass-dsl-libs-core
+ Downloaded pycountry
+ Downloaded sentencepiece
+ Downloaded cuda-bindings
+ Downloaded nvidia-cuda-cupti
+ Downloaded transformers
+ Downloaded numpy
+ Downloaded triton
+ Downloaded nccl-extensions
+ Downloaded z3-solver
+ Downloaded nvidia-cudnn-frontend
+ Downloaded pynvvideocodec
+ Downloaded nvidia-cuda-nvcc
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded nvidia-nvjitlink
+ Downloaded tilelang
+ Downloaded llvmlite
+ Downloaded nvidia-curand
+ Downloaded nvidia-nvshmem-cu13
+ Downloaded flashinfer-python
+ Downloaded opencv-python-headless
+ Downloaded nvidia-nvvm
+ Downloaded nvidia-cutlass-dsl-libs-cu12
+ Downloaded nvidia-cutlass-dsl-libs-cu13
+ Downloaded tokenspeed-triton
+ Downloaded nvidia-cusparse
+ Downloaded torch
+ Downloaded nvidia-cusparselt-cu13
+ Downloaded nvidia-nccl-cu13
+ Downloaded nvidia-cufft
+ Downloaded nvidia-cusolver
+ Downloaded nvidia-cublas
+ Downloaded vllm
+ Downloaded nvidia-cudnn-cu13
+Prepared 199 packages in 10.86s
+Installed 199 packages in 689ms
+ + agent-detector==2.0.0
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.9.0
+ + anthropic==2.25.0
+ + anyio==4.16.0
+ + apache-tvm-ffi==0.1.11
+ + astor==0.8.1
+ + attrs==26.1.0
+ + blake3==1.0.12
+ + cachetools==8.0.5
+ + cbor2==6.3.0
+ + certifi==2026.11.20
+ + cffi==2.1.1
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpickle==3.1.3
+ + compressed-tensors==0.17.0
+ + cryptography==51.0.1
+ + cuda-bindings==13.5.1
+ + cuda-core==1.3.1
+ + cuda-pathfinder==1.10.2
+ + cuda-python==13.5.1
+ + cuda-tile==1.9.0
+ + cuda-toolkit==13.2.1
+ + depyf==0.20.0
+ + detect-installer==0.2.1
+ + dill==0.4.1
+ + dnspython==2.9.2
+ + docstring-parser==0.18.0
+ + einops==0.8.2
+ + email-validator==2.4.0
+ + fastapi==0.136.3
+ + fastapi-cli==0.0.35
+ + fastapi-cloud-cli==0.29.3
+ + fastar==0.12.0
+ + fastsafetensors==0.5.0
+ + filelock==4.7.0
+ + flashinfer-python==0.7.2.post1
+ + frozenlist==1.8.0
+ + fsspec==2026.9.0
+ + googleapis-common-protos==1.76.0
+ + grpcio==1.86.1
+ + h11==0.16.0
+ + hf-xet==1.8.2
+ + httpcore==1.0.9
+ + httpcore2==2.18.4
+ + httptools==0.9.0
+ + httpx==0.29.0
+ + httpx2==2.18.4
+ + huggingface-hub==2.8.0
+ + humming-kernels==0.1.19
+ + idna==3.22
+ + ijson==3.6.0
+ + instanttensor==0.2.3
+ + interegular==0.3.3
+ + jinja2==3.1.6
+ + jiter==0.21.0
+ + jmespath==1.1.0
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + lark==1.2.2
+ + llguidance==1.7.6
+ + llvmlite==0.47.0
+ + lm-format-enforcer==0.11.3
+ + loguru==0.8.0
+ + markdown-it-py==4.4.0
+ + markupsafe==3.0.4
+ + mcp==2.4.1
+ + mcp-types==2.4.1
+ + mdurl==0.1.2
+ + mistral-common==2.0.0rc1
+ + ml-dtypes==0.7.0
+ + model-hosting-container-standards==0.1.17
+ + mpmath==1.3.0
+ + msgspec==0.23.0
+ + multidict==7.3.0
+ + nccl-extensions==0.3.0
+ + nccl4py==0.7.0
+ + networkx==3.7
+ + ninja==1.13.2
+ + numba==0.65.0
+ + numpy==2.4.6
+ + nvidia-cublas==13.4.0.1
+ + nvidia-cuda-cccl==13.3.5.0.6
+ + nvidia-cuda-crt==13.5.79
+ + nvidia-cuda-cupti==13.2.75
+ + nvidia-cuda-nvcc==13.5.79.post1
+ + nvidia-cuda-nvrtc==13.2.78
+ + nvidia-cuda-runtime==13.2.75
+ + nvidia-cudnn-cu13==9.24.0.43
+ + nvidia-cudnn-frontend==1.35.1
+ + nvidia-cufft==12.2.0.46
+ + nvidia-cufile==1.17.1.22
+ + nvidia-curand==10.4.2.55
+ + nvidia-cusolver==12.2.0.1
+ + nvidia-cusparse==12.7.10.1
+ + nvidia-cusparselt-cu13==0.8.1
+ + nvidia-cutlass-dsl==4.8.0
+ + nvidia-cutlass-dsl-libs-base==4.8.0
+ + nvidia-cutlass-dsl-libs-core==4.8.0
+ + nvidia-cutlass-dsl-libs-cu12==4.8.0
+ + nvidia-cutlass-dsl-libs-cu13==4.8.0
+ + nvidia-ml-py==13.620.70
+ + nvidia-nccl-cu13==2.30.7
+ + nvidia-nvjitlink==13.5.79
+ + nvidia-nvshmem-cu13==3.4.5
+ + nvidia-nvtx==13.2.75
+ + nvidia-nvvm==13.5.79
+ + nvtx==0.2.15
+ + openai==3.76.1
+ + opencv-python-headless==5.1.0.95
+ + opentelemetry-api==1.46.2
+ + opentelemetry-exporter-http-transport==0.67b2
+ + opentelemetry-exporter-otlp==1.46.2
+ + opentelemetry-exporter-otlp-common==0.67b2
+ + opentelemetry-exporter-otlp-proto-common==1.46.2
+ + opentelemetry-exporter-otlp-proto-grpc==1.46.2
+ + opentelemetry-exporter-otlp-proto-http==1.46.2
+ + opentelemetry-proto==1.46.2
+ + opentelemetry-sdk==1.46.2
+ + opentelemetry-semantic-conventions==0.67b2
+ + opentelemetry-semantic-conventions-ai==0.5.1
+ + orjson==3.13.0
+ + oss-harmony==0.0.12
+ + outlines-core==0.2.14
+ + packaging==26.4
+ + partial-json-parser==0.2.1.1.post7
+ + pillow==13.0.0
+ + prometheus-client==0.27.0
+ + prometheus-fastapi-instrumentator==8.1.1
+ + propcache==0.5.4
+ + protobuf==7.37.1
+ + psutil==7.2.2
+ + py-cpuinfo==9.0.0
+ + pybase64==1.5.4
+ + pycountry==26.2.16
+ + pycparser==3.12
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-extra-types==2.11.1
+ + pydantic-settings==2.16.4
+ + pygments==2.21.1
+ + pyjwt==2.15.1
+ + pynvvideocodec==2.0.4
+ + python-dotenv==1.2.5
+ + python-json-logger==4.2.0
+ + python-multipart==0.0.37
+ + pyyaml==6.0.5
+ + pyzmq==27.3.0
+ + quack-kernels==0.6.5
+ + referencing==0.37.0
+ + regex==2026.12.31
+ + requests==2.34.2
+ + rich==15.0.0
+ + rich-toolkit==0.20.6
+ + rignore==0.8.1
+ + rpds-py==2026.12.2
+ + safetensors==0.8.0
+ + sentencepiece==0.2.3
+ + sentry-sdk==3.1.0
+ + setproctitle==1.3.8
+ + setuptools==80.10.2
+ + shellingham==1.5.4
+ + six==1.17.0
+ + sniffio==1.3.1
+ + sse-starlette==5.0.0
+ + starlette==1.11.2
+ + supervisor==4.3.0
+ + sympy==1.14.0
+ + tabulate==0.10.0
+ + tiktoken==0.14.0
+ + tilelang==0.1.12
+ + tokenizers==0.23.3
+ + tokenspeed-mla==2.0.3
+ + tokenspeed-triton==3.9.10.post20261216
+ + torch==2.14.0+cu132
+ + torch-c-dlpack-ext==0.1.5
+ + torchaudio==2.11.0+cpu
+ + torchcodec==1.0.0+cu132
+ + torchvision==0.29.0+cu132
+ + tqdm==4.70.2
+ + transformers==5.20.2
+ + triton==3.8.0
+ + truststore==0.10.5
+ + typer==0.30.2
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + urllib3==2.8.1
+ + uvicorn==0.58.0
+ + uvloop==0.24.0
+ + vllm==0.33.0
+ + watchfiles==1.3.0
+ + websockets==17.4
+ + xgrammar==0.2.8
+ + yarl==1.25.1
+ + z3-solver==4.15.4.0
+Resolved 69 packages in 758ms
+   Building rouge-score==0.1.2
+   Building word2number==1.1
+   Building sqlitedict==2.1.0
+Downloading pandas (11.5MiB)
+Downloading scipy (33.7MiB)
+Downloading lxml (5.0MiB)
+Downloading lm-eval (8.7MiB)
+Downloading scikit-learn (9.1MiB)
+Downloading nltk (1.6MiB)
+Downloading pyarrow (59.8MiB)
+      Built word2number==1.1
+      Built sqlitedict==2.1.0
+      Built rouge-score==0.1.2
+ Downloaded nltk
+ Downloaded lxml
+ Downloaded scikit-learn
+ Downloaded pandas
+ Downloaded scipy
+ Downloaded lm-eval
+ Downloaded pyarrow
+Prepared 33 packages in 1.04s
+Installed 33 packages in 120ms
+ + absl-py==2.5.1
+ + chardet==6.0.0.post1
+ + colorama==0.4.6
+ + dataproperty==1.1.1
+ + datasets==5.2.0
+ + defusedxml==0.7.1
+ + evaluate==0.4.6
+ + joblib==1.6.0
+ + lm-eval==0.4.13
+ + lxml==6.2.1
+ + mbstrdecoder==1.1.5
+ + more-itertools==11.2.1
+ + multiprocess==0.70.19
+ + narwhals==2.31.0
+ + nltk==3.10.4
+ + pandas==3.1.2
+ + pathvalidate==3.3.1
+ + portalocker==4.5.0
+ + pyarrow==27.0.0
+ + pytablewriter==1.2.1
+ + python-dateutil==2.9.0.post0
+ + pytz==2026.6
+ + rouge-score==0.1.2
+ + sacrebleu==2.6.0
+ + scikit-learn==1.10.0
+ + scipy==1.18.1
+ + sqlitedict==2.1.0
+ + tabledata==1.3.5
+ + tcolorpy==0.1.7
+ + threadpoolctl==3.8.0
+ + typepy==1.3.5
+ + word2number==1.1
+ + xxhash==4.1.0
+Resolved 30 packages in 61ms
+   Building sarvam-loop @ file:///home/user/sarvam-loop-eval/sarvam_loop
+      Built sarvam-loop @ file:///home/user/sarvam-loop-eval/sarvam_loop
+Prepared 1 package in 1.72s
+Installed 1 package in 314ms
+ + sarvam-loop==0.1.0 (from file:///home/user/sarvam-loop-eval/sarvam_loop)
+W1228 18:15:56.951000 3089 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1228 18:15:56.952000 3089 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1228 18:15:56.952000 3089 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+vllm 0.33.0 | lm_eval 0.4.13 | torch 2.14.0+cu132 | cuda: True NVIDIA RTX PRO 6000 Blackwell Server Edition
+Traceback (most recent call last):
+  File "<stdin>", line 9, in <module>
+AttributeError: module 'sarvam_loop' has no attribute 'patch_sarvam'
+[bootstrap 2026-12-28 18:16:14] setup-failed-1 (metered spend $0.06)
+[bootstrap 2026-12-28 18:16:14] powering off in 20 min unless the VM is stopped through the API first
+Terminated
+[bootstrap 2026-12-28 18:18:49] SIGTERM: preemption or stop; the run stays resumable
+[bootstrap 2026-12-28 18:19:21] boot 83f9e319-b290-4a7d-98c9-ee79d55c9451, metered spend so far $0.15 of $14.40
+name, memory.total [MiB], driver_version
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 580.196.07
+downloading uv 0.14.0 x86_64-unknown-linux-gnu
+installing to /home/user/.local/bin
+  uv
+  uvx
+everything's installed!
+Checked 1 package in 7ms
+Checked 3 packages in 4ms
+Resolved 30 packages in 8ms
+   Building sarvam-loop @ file:///home/user/sarvam-loop-eval/sarvam-loop-plugin
+      Built sarvam-loop @ file:///home/user/sarvam-loop-eval/sarvam-loop-plugin
+Prepared 1 package in 560ms
+Uninstalled 1 package in 0.38ms
+Installed 1 package in 1ms
+ - sarvam-loop==0.1.0 (from file:///home/user/sarvam-loop-eval/sarvam_loop)
+ + sarvam-loop==0.1.0 (from file:///home/user/sarvam-loop-eval/sarvam-loop-plugin)
+W1228 18:19:31.927000 4490 torch/_opaque_base.py:6] torch._opaque_base is deprecated, use torch._custom_class_base instead
+W1228 18:19:31.928000 4490 torch/_library/opaque_object.py:288] register_opaque_type is deprecated, use register_custom_class instead
+W1228 18:19:31.928000 4490 torch/_library/opaque_object.py:211] typ='value' is deprecated, use typ='constant' instead
+vllm 0.33.0 | lm_eval 0.4.13 | torch 2.14.0+cu132 | cuda: True NVIDIA RTX PRO 6000 Blackwell Server Edition
+loop patch applies to this vLLM's SarvamMLABlock
+Downloading sarvamai/sarvam-105b-1711 (~65 GB) to /home/user/models/sarvam-105b-1711
+<stdin>:12: DeprecationWarning: get_task_dict is deprecated. Use TaskManager.load() instead.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 13435.10 examples/s]
+Generating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 3343.04 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1874.13 examples/s]
+Generating test split:   0%|          | 0/135 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 135/135 [00:00<00:00, 32144.82 examples/s]
+Generating validation split:   0%|          | 0/14 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 14/14 [00:00<00:00, 5462.86 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1865.30 examples/s]
+Generating test split:   0%|          | 0/152 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 152/152 [00:00<00:00, 37326.36 examples/s]
+Generating validation split:   0%|          | 0/16 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 16/16 [00:00<00:00, 5375.16 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1799.20 examples/s]
+Generating test split:   0%|          | 0/144 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 144/144 [00:00<00:00, 35438.58 examples/s]
+Generating validation split:   0%|          | 0/16 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 16/16 [00:00<00:00, 5342.64 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2317.04 examples/s]
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 27654.14 examples/s]
+Generating validation split:   0%|          | 0/8 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 8/8 [00:00<00:00, 3195.36 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2141.26 examples/s]
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 27248.13 examples/s]
+Generating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 5917.32 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 2830.55 examples/s]
+Generating test split:   0%|          | 0/100 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 100/100 [00:00<00:00, 24656.42 examples/s]
+Generating validation split:   0%|          | 0/11 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 11/11 [00:00<00:00, 4314.32 examples/s]
+Generating dev split:   0%|          | 0/5 [00:00<?, ? examples/s]Generating dev split: 100%|██████████| 5/5 [00:00<00:00, 1970.08 examples/s]

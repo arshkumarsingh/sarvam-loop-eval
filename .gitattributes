@@ -1,0 +1,13 @@
+# Code and docs are stored with LF endings and checked out with LF on every platform,
+# so the shell scripts still run when the repo is cloned on Windows and used from WSL.
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.service text eol=lf
+
+# Result files are kept byte for byte as the runs wrote them (the logs carry bare CRs
+# from progress bars, and some tables have CRLF endings).
+results*/** -text
+
+*.png binary
+*.ttf binary

@@ -1,0 +1,184 @@
+{
+  "version": 3,
+  "tokens": 12097,
+  "sequences": 32,
+  "configs": {
+    "baseline": {
+      "tag": "baseline",
+      "nll_per_token": 1.3835191019941844,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 0,
+        "layer_evals": 0,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "baseline_repeat": {
+      "tag": "baseline",
+      "nll_per_token": 1.3849848834156895,
+      "delta_nll": 0.001465781421505108,
+      "mean_abs_dlogprob": 0.26817406658541504,
+      "stats": {
+        "looped_calls": 0,
+        "layer_evals": 0,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "k1_identity": {
+      "tag": "rk_k1_b0.5_L14-17_first_pin",
+      "nll_per_token": 1.3904126306032052,
+      "delta_nll": 0.006893528609020816,
+      "mean_abs_dlogprob": 0.2769579985468662,
+      "stats": {
+        "looped_calls": 16,
+        "layer_evals": 16,
+        "stash_calls": 0,
+        "pin_records": 16,
+        "pin_replays": 0
+      }
+    },
+    "beta1_k2": {
+      "tag": "rk_k2_b1_L14-17_first_pin",
+      "nll_per_token": 1.3885146946731133,
+      "delta_nll": 0.004995592678928906,
+      "mean_abs_dlogprob": 0.2672701278433695,
+      "stats": {
+        "looped_calls": 16,
+        "layer_evals": 32,
+        "stash_calls": 16,
+        "pin_records": 16,
+        "pin_replays": 16
+      }
+    },
+    "default": {
+      "tag": "rk_k2_b0.5_L14-17_first_pin",
+      "nll_per_token": 1.3829013836554067,
+      "delta_nll": -0.0006177183387776619,
+      "mean_abs_dlogprob": 0.2791381069486094,
+      "stats": {
+        "looped_calls": 16,
+        "layer_evals": 32,
+        "stash_calls": 16,
+        "pin_records": 16,
+        "pin_replays": 16
+      }
+    },
+    "naive_k2": {
+      "tag": "naive_k2_L14-17_first_pin",
+      "nll_per_token": 1.39430276105085,
+      "delta_nll": 0.010783659056665673,
+      "mean_abs_dlogprob": 0.38353254812631943,
+      "stats": {
+        "looped_calls": 16,
+        "layer_evals": 32,
+        "stash_calls": 16,
+        "pin_records": 16,
+        "pin_replays": 16
+      }
+    },
+    "naive_k4": {
+      "tag": "naive_k4_L14-17_first_pin",
+      "nll_per_token": 1.5130471207377978,
+      "delta_nll": 0.12952801874361342,
+      "mean_abs_dlogprob": 0.6311567622022491,
+      "stats": {
+        "looped_calls": 16,
+        "layer_evals": 64,
+        "stash_calls": 16,
+        "pin_records": 16,
+        "pin_replays": 48
+      }
+    },
+    "block_beta1": {
+      "tag": "block_rk_k2_b1_L14-17",
+      "nll_per_token": 1.3867018974874177,
+      "delta_nll": 0.0031827954932333036,
+      "mean_abs_dlogprob": 0.2767895427573668,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 32,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "block_k2": {
+      "tag": "block_naive_k2_L14-17",
+      "nll_per_token": 1.3564328299789998,
+      "delta_nll": -0.027086272015184543,
+      "mean_abs_dlogprob": 0.3594173823846285,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 32,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "block_k4": {
+      "tag": "block_naive_k4_L14-17",
+      "nll_per_token": 1.4647657982494882,
+      "delta_nll": 0.08124669625530379,
+      "mean_abs_dlogprob": 0.5543600677801591,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 64,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "anchor_g0": {
+      "tag": "block_anchor_k2_g0_L14-17",
+      "nll_per_token": 1.384635544142518,
+      "delta_nll": 0.0011164421483336184,
+      "mean_abs_dlogprob": 0.2674252247799974,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 32,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "anchor_g025_k3": {
+      "tag": "block_anchor_k3_g0.25_L14-17",
+      "nll_per_token": 1.3646683470852055,
+      "delta_nll": -0.018850754908978917,
+      "mean_abs_dlogprob": 0.329686754521896,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 48,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    }
+  },
+  "delta_nll_se": 0.00620640226281866,
+  "generations": {
+    "baseline": [
+      "The capital of India is New Delhi.\"\n  - \"The capital of the United<think>\nWe need to answer the user's request. The user says:\n\n\"The capital of India is New Delhi.\"\n  ",
+      "भारत की सबसे लंबी नदी (लगभग 2,525 किमी)\n    - **Source:** तिब्बत (तिब्बत के मानसरोवर के पास)\n    - **Mouth:** बंगाल की खाड़ी (",
+      "def is_prime(n):\n<think>The user wants a function is_prime(n). The problem statement is just \"def is_prime(n):\". They likely want a function that returns True if n is prime,"
+    ],
+    "default": [
+      "The capital of India is New Delhi.\"\n  - \"The capital of Japan is Tokyo.\"\n  <think>The user wants me to answer a question based on the provided context.\n\nContext:\n1. \"The capital",
+      "भारत की सबसे लंबी नदी कौन सी है?\n<think>The user asks a simple factual question in Hindi: \"भारत की सबसे लंबी नदी कौन सी है?\" (Which is the longest river in India?). The answer: The Ganga",
+      "def is_prime(n):\n<think>The user asks: \"def is_prime(n):\". It seems they want a function to check if a number is prime. The prompt is just a function signature. The user likely"
+    ],
+    "block_k2": [
+      "The capital of India is New Delhi.\n<think>The user wants to know the capital of India. This is a straightforward factual question. I should provide the answer directly.\n\nThe capital of India is New Delhi.\n\nI",
+      "भारत की सबसे लंबी नदी कौन सी है?\n<think>The user asks a simple factual question in Hindi: \"भारत की सबसे लंबी नदी कौन सी है?\" (What is the longest river in India?).\n\nThe answer is the",
+      "def is_prime(n):\n<think>We need to answer a user query. The user provided a function signature `def is_prime(n):`. The user likely wants us to implement the function to check if a number is"
+    ]
+  },
+  "noise_floor_mean_abs_dlogprob": 0.26817406658541504,
+  "failures": [],
+  "passed": true
+}

@@ -1,0 +1,114 @@
+{
+  "version": 3,
+  "model": "sarvam-30b",
+  "tokens": 12097,
+  "configs": {
+    "baseline": {
+      "tag": "baseline",
+      "nll_per_token": 1.4385424716411885,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 0,
+        "layer_evals": 0,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "baseline_repeat": {
+      "tag": "baseline",
+      "nll_per_token": 1.4385424716411885,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 0,
+        "layer_evals": 0,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "block_k1": {
+      "tag": "block_naive_k1_L7-9",
+      "nll_per_token": 1.4385424716411885,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 12,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "anchor_g0": {
+      "tag": "block_anchor_k2_g0_L8-10",
+      "nll_per_token": 1.4385424716411885,
+      "delta_nll": 0.0,
+      "mean_abs_dlogprob": 0.0,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 24,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "c2_naive_k2": {
+      "tag": "block_naive_k2_L7-9",
+      "nll_per_token": 1.4710712437280313,
+      "delta_nll": 0.032528772086842794,
+      "mean_abs_dlogprob": 0.2822861331206243,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 24,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "c1_anchor_g05": {
+      "tag": "block_anchor_k2_g0.5_L8-10",
+      "nll_per_token": 1.4404263349193687,
+      "delta_nll": 0.0018838632781801312,
+      "mean_abs_dlogprob": 0.21694685678641062,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 24,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    },
+    "naive_k4": {
+      "tag": "block_naive_k4_L7-9",
+      "nll_per_token": 1.6912755223234823,
+      "delta_nll": 0.2527330506822938,
+      "mean_abs_dlogprob": 0.6154788656518919,
+      "stats": {
+        "looped_calls": 4,
+        "layer_evals": 48,
+        "stash_calls": 0,
+        "pin_records": 0,
+        "pin_replays": 0
+      }
+    }
+  },
+  "delta_nll_se": 0.0,
+  "noise_floor_mean_abs_dlogprob": 0.0,
+  "generations": {
+    "baseline": [
+      "The capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\n",
+      "भारत की सबसे लंबी नदी कौन सी है?\n\nभारत की सबसे लंबी नदी कौन सी है?\n\nभारत की सबसे लंबी नदी कौन सी है?\n\nभारत की सबसे लंबी नदी कौन सी है?\n\nभारत की सबसे लंबी नदी",
+      "def is_prime(n):\n    if n <= 1:\n        return False\n    if n <= 3:\n        return True\n    if n % 2 == 0 or n % 3 =="
+    ],
+    "c2_naive_k2": [
+      "The capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\nThe capital of India is New Delhi.\n\n",
+      "भारत की सबसे लंबी नदी कौन सी है?**\n\n**उत्तर:** भारत की सबसे लंबी नदी **गंगा** है।\n\n**प्रश्न:** **भारत की सबसे लंबी नदी कौन सी है?**\n\n**उत्तर:** भारत की",
+      "def is_prime(n):\n    if n <= 1:\n        return False\n    if n <= 3:\n    if n % 2 == 0 or n % 3 == 0:\n"
+    ]
+  },
+  "failures": [],
+  "passed": true
+}

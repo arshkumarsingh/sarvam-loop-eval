@@ -1,0 +1,26 @@
+{
+  "configs": {
+    "baseline": {
+      "fast_requests": 40,
+      "mean_abs_diff": 1.0077560538426042,
+      "mean_signed_diff": 0.06624232539907098,
+      "noise_mean_abs_diff": 0.8615675888257102,
+      "noise_se": 0.23837815019958372,
+      "answers_checked": 11,
+      "answers_changed": 0,
+      "noise_answers_changed": 0
+    },
+    "default": {
+      "fast_requests": 40,
+      "mean_abs_diff": 0.7549634994706139,
+      "mean_signed_diff": 0.13740213012788444,
+      "noise_mean_abs_diff": 0.6664067091187462,
+      "noise_se": 0.17103363754915457,
+      "answers_checked": 11,
+      "answers_changed": 0,
+      "noise_answers_changed": 0
+    }
+  },
+  "enabled": true,
+  "reason": null
+}
